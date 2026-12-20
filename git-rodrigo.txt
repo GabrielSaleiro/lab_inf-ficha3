@@ -1,0 +1,5 @@
+Comandos de gestão de ramos do Git
+
+git branch - Apresenta os ramos locais existentes.
+git switch - Permite mudar de ramo.
+git merge - Junta as alterações de um ramo ao ramo atual.
