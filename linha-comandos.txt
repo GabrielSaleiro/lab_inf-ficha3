@@ -1,0 +1,5 @@
+Guia de comandos da linha de comandos
+
+pwd - Mostra o caminho da diretoria atual.
+mkdir - Cria uma nova diretoria.
+cd - Permite mudar de ficheiro.
