@@ -1,0 +1,5 @@
+Guia de comandos de máquinas virtuais
+
+uname -r - Mostra a versão do kernel do Linux.
+hostname - Mostra o nome do computador.
+free -h - Mostra informações sobre a memória do sistema.
