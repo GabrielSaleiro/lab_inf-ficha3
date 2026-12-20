@@ -1,4 +1,4 @@
-Guia de comandos – Engenharia de Sistemas Informáticos
+Guia de comandos – Lab_Inf LESI
 
 Gabriel Saleiro
 Guilherme Oliveira
