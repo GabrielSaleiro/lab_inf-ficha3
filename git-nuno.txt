@@ -1,0 +1,5 @@
+Comandos de consulta do Git
+
+git status - Mostra o estado atual do repositório.
+git log - Apresenta o histórico de commits.
+git diff - Mostra as alterações ainda não adicionadas à área de preparação.
