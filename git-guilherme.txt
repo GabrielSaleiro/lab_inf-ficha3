@@ -1,0 +1,5 @@
+Comandos básicos de Git
+
+git init - Inicializa um repositório Git.
+git add - Adiciona alterações à área de preparação.
+git commit - Regista as alterações preparadas no histórico do repositório.
